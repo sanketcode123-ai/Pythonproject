@@ -90,36 +90,6 @@ Library-Management-System/
 -   No separate SQLite installation is normally required because Python
     includes the `sqlite3` module.
 
-## Installation and Setup
-
-### 1. Check Python
-
-Open Command Prompt or the VS Code terminal and run:
-
-``` bash
-python --version
-```
-
-### 2. Install PyQt5
-
-``` bash
-python -m pip install PyQt5
-```
-
-If `python` is not recognized on Windows, try:
-
-``` bash
-py -m pip install PyQt5
-```
-
-### 3. Open the project folder
-
-Open the folder containing the Python source file in VS Code, or
-navigate to it in Command Prompt:
-
-``` bash
-cd path\to\Library-Management-System
-```
 
 ### 4. Run the application
 
